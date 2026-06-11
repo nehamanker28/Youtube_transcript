@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:YouTubeTranscript.ViewModels"
+             x:Class="YouTubeTranscript.Views.MainPage"
+             x:DataType="viewModels:MainViewModel"
+             Title="YouTube Transcript">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="YouTube Transcript"
+                   Style="{StaticResource Headline}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <Label Text="Paste a YouTube URL to load a mock transcript and generate a summary."
+                   Style="{StaticResource SubHeadline}" />
+
+            <Entry Placeholder="https://www.youtube.com/watch?v=..."
+                   Text="{Binding YouTubeUrl}"
+                   Keyboard="Url"
+                   ClearButtonVisibility="WhileEditing" />
+
+            <Button Text="Get Transcript"
+                    Command="{Binding GetTranscriptCommand}"
+                    IsEnabled="{Binding IsNotBusy}" />
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}"
+                               IsVisible="{Binding IsBusy}" />
+
+            <Border IsVisible="{Binding HasError}"
+                    StrokeThickness="1"
+                    Padding="12">
+                <Label Text="{Binding ErrorMessage}"
+                       TextColor="#B3261E" />
+            </Border>
+
+            <Label Text="Transcript"
+                   Style="{StaticResource Title}"
+                   IsVisible="{Binding HasTranscript}" />
+
+            <Border IsVisible="{Binding HasTranscript}"
+                    StrokeThickness="1"
+                    Padding="12">
+                <ScrollView HeightRequest="220">
+                    <Label Text="{Binding Transcript}"
+                           LineBreakMode="WordWrap" />
+                </ScrollView>
+            </Border>
+
+            <Button Text="Summarize"
+                    Command="{Binding SummarizeCommand}"
+                    IsEnabled="{Binding CanSummarize}" />
+
+            <Label Text="Key points"
+                   Style="{StaticResource Title}"
+                   IsVisible="{Binding HasSummary}" />
+
+            <CollectionView ItemsSource="{Binding SummaryPoints}"
+                            IsVisible="{Binding HasSummary}"
+                            SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="x:String">
+                        <Grid ColumnDefinitions="Auto,*"
+                              ColumnSpacing="10"
+                              Padding="0,4">
+                            <Label Text="•" />
+                            <Label Grid.Column="1"
+                                   Text="{Binding .}"
+                                   LineBreakMode="WordWrap" />
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
