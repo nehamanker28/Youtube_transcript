@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:YouTubeTranscript.ViewModels"
+             x:Class="YouTubeTranscript.Views.SummaryPage"
+             x:DataType="viewModels:SummaryPageViewModel"
+             Title="Summary"
+             BackgroundColor="#F8F6F7">
+
+    <Grid RowDefinitions="*,Auto">
+        <ScrollView Grid.Row="0">
+            <VerticalStackLayout Padding="14,10,14,24" Spacing="12">
+                <Border StrokeThickness="0"
+                        StrokeShape="RoundRectangle 10"
+                        HeightRequest="190"
+                        BackgroundColor="#141417">
+                    <Grid>
+                           <Image Source="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=1080&amp;q=80"
+                               Aspect="AspectFill" />
+                    </Grid>
+                </Border>
+
+                  <Label Text="{Binding VideoTitle}"
+                       FontSize="26"
+                       FontAttributes="Bold"
+                       TextColor="#1D1D1D"
+                       LineBreakMode="WordWrap" />
+
+                <HorizontalStackLayout Spacing="10">
+                    <Label Text="◷ 12:45 Duration"
+                           FontSize="13"
+                           TextColor="#666666" />
+                    <Label Text="•"
+                           FontSize="13"
+                           TextColor="#666666" />
+                    <Label Text="1.2M views"
+                           FontSize="13"
+                           TextColor="#666666" />
+                </HorizontalStackLayout>
+
+                <Border Stroke="#E4DADB"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 10"
+                        BackgroundColor="#F2ECEC"
+                        Padding="14,12">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="OVERVIEW"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="#A31717" />
+                        <Label Text="{Binding Overview}"
+                               FontSize="17"
+                               TextColor="#2D2D2D"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <Label Text="Key Takeaways"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       TextColor="#101010" />
+
+                <CollectionView ItemsSource="{Binding SummaryPoints}"
+                                SelectionMode="None"
+                                EmptyView="No summary points yet.">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate x:DataType="x:String">
+                            <Border Stroke="#E6DFDF"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10"
+                                    BackgroundColor="#F8F8F8"
+                                    Padding="10"
+                                    Margin="0,0,0,8">
+                                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+                                    <Border WidthRequest="28"
+                                            HeightRequest="28"
+                                            StrokeThickness="0"
+                                            BackgroundColor="#A90000"
+                                            StrokeShape="RoundRectangle 14"
+                                            VerticalOptions="Start">
+                                        <Label Text="•"
+                                               TextColor="White"
+                                               HorizontalTextAlignment="Center"
+                                               VerticalTextAlignment="Center"
+                                               FontAttributes="Bold" />
+                                    </Border>
+                                    <Label Grid.Column="1"
+                                           Text="{Binding .}"
+                                           FontSize="15"
+                                           TextColor="#222"
+                                           LineBreakMode="WordWrap" />
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <Label Text="Full Transcript"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       TextColor="#121212"
+                       Margin="0,8,0,0" />
+
+                  <Label Text="{Binding Transcript}"
+                      FontSize="15"
+                      TextColor="#2A2A2A"
+                      LineBreakMode="WordWrap" />
+
+                  <ActivityIndicator IsVisible="{Binding IsBusy}"
+                            IsRunning="{Binding IsBusy}" />
+
+                  <Label Text="{Binding ErrorMessage}"
+                      TextColor="#B3261E"
+                      IsVisible="{Binding HasError}" />
+
+                  <HorizontalStackLayout Spacing="10">
+                      <Button Text="Refresh Transcript"
+                        Command="{Binding GetTranscriptCommand}"
+                        IsEnabled="{Binding IsNotBusy}" />
+                      <Button Text="Refresh Summary"
+                        Command="{Binding SummarizeCommand}"
+                        IsEnabled="{Binding CanSummarize}" />
+                  </HorizontalStackLayout>
+            </VerticalStackLayout>
+        </ScrollView>
+
+       
+    </Grid>
+
+</ContentPage>

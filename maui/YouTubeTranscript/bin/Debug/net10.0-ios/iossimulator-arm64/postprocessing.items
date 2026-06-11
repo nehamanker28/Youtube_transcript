@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_PostProcessingItem Include="YouTubeTranscript.app/YouTubeTranscript">
+      <IsAppExtension>false</IsAppExtension>
+      <BCSymbolMapName>YouTubeTranscript.bcsymbolmap</BCSymbolMapName>
+      <NoDSymUtil>true</NoDSymUtil>
+      <dSYMSourcePathExists>false</dSYMSourcePathExists>
+      <NoSymbolStrip>true</NoSymbolStrip>
+      <dSYMInfoPlistRelativePath>YouTubeTranscript.app.dSYM\Contents\Info.plist</dSYMInfoPlistRelativePath>
+      <SymbolFile>/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/obj/Debug/net10.0-ios/iossimulator-arm64/mtouch-symbols.list</SymbolFile>
+      <DSymName>YouTubeTranscript.app.dSYM</DSymName>
+      <SourceProjectPath>/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript</SourceProjectPath>
+      <IsXPCService></IsXPCService>
+    </_PostProcessingItem>
+  </ItemGroup>
+</Project>

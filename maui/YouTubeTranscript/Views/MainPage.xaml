@@ -6,6 +6,30 @@
              x:DataType="viewModels:MainViewModel"
              Title="YouTube Transcript">
 
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style x:Key="Headline" TargetType="Label">
+                <Setter Property="TextColor" Value="{AppThemeBinding Light=#190649, Dark=White}" />
+                <Setter Property="FontSize" Value="32" />
+                <Setter Property="HorizontalOptions" Value="Center" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+            </Style>
+
+            <Style x:Key="SubHeadline" TargetType="Label">
+                <Setter Property="TextColor" Value="{AppThemeBinding Light=#190649, Dark=White}" />
+                <Setter Property="FontSize" Value="24" />
+                <Setter Property="HorizontalOptions" Value="Center" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+            </Style>
+
+            <Style x:Key="Title" TargetType="Label">
+                <Setter Property="TextColor" Value="{AppThemeBinding Light=#190649, Dark=White}" />
+                <Setter Property="FontSize" Value="20" />
+                <Setter Property="FontAttributes" Value="Bold" />
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
     <ScrollView>
         <VerticalStackLayout Padding="24" Spacing="16">
             <Label Text="YouTube Transcript"

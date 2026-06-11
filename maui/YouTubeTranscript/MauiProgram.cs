@@ -20,6 +20,13 @@ public static class MauiProgram
 
 		builder.Services.AddSingleton<MainPage>();
 		builder.Services.AddSingleton<MainViewModel>();
+		builder.Services.AddSingleton<AppShell>();
+		builder.Services.AddSingleton<Home>();
+		builder.Services.AddSingleton<HomeViewModel>();
+		builder.Services.AddTransient<LoadingPage>();
+		builder.Services.AddTransient<LoadingPageViewModel>();
+		builder.Services.AddTransient<SummaryPage>();
+		builder.Services.AddTransient<SummaryPageViewModel>();
 		builder.Services.AddSingleton<ITranscriptService, MockTranscriptService>();
 		builder.Services.AddSingleton<ISummaryService, MockSummaryService>();
 

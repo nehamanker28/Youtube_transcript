@@ -4,16 +4,16 @@ namespace YouTubeTranscript;
 
 public partial class App : Application
 {
-	private readonly MainPage _mainPage;
+	private readonly Home _homePage;
 
-	public App(MainPage mainPage)
+	public App(Home homePage)
 	{
 		InitializeComponent();
-		_mainPage = mainPage;
+		_homePage = homePage;
 	}
 
 	protected override Window CreateWindow(IActivationState? activationState)
 	{
-		return new Window(_mainPage);
+		return new Window(new NavigationPage(_homePage));
 	}
 }

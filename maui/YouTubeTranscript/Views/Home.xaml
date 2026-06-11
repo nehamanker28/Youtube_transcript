@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:YouTubeTranscript.ViewModels"
+             x:Class="YouTubeTranscript.Views.Home"
+             x:DataType="viewModels:HomeViewModel"
+             Title="YouTube Transcript">
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style x:Key="Headline" TargetType="Label">
+                <Setter Property="TextColor" Value="{AppThemeBinding Light=#190649, Dark=White}" />
+                <Setter Property="FontSize" Value="32" />
+                <Setter Property="HorizontalOptions" Value="Center" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+            </Style>
+
+            <Style x:Key="SubHeadline" TargetType="Label">
+                <Setter Property="TextColor" Value="{AppThemeBinding Light=#190649, Dark=White}" />
+                <Setter Property="FontSize" Value="23" />
+                <Setter Property="HorizontalOptions" Value="Center" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+            </Style>
+            <Style x:Key="TitlePlaceholder" TargetType="Label">
+                <Setter Property="TextColor" Value="{AppThemeBinding Light=#190649, Dark=White}" />
+                <Setter Property="FontSize" Value="12" />
+                <Setter Property="HorizontalOptions" Value="Center" />
+                <Setter Property="HorizontalTextAlignment" Value="Start" />
+            </Style>
+            <Style x:Key="Title" TargetType="Label">
+                <Setter Property="TextColor" Value="{AppThemeBinding Light=#190649, Dark=White}" />
+                <Setter Property="FontSize" Value="20" />
+                <Setter Property="FontAttributes" Value="Bold" />
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="YT Transcript"
+                   Style="{StaticResource Headline}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <Label Text="Paste a YouTube URL to load a mock transcript and generate a summary."
+                   Style="{StaticResource TitlePlaceholder}" />
+
+            <Entry Placeholder="https://www.youtube.com/watch?v=..."
+                   Text="{Binding YouTubeUrl}"
+                   Keyboard="Url"
+                   ClearButtonVisibility="WhileEditing" />
+
+            <Button Text="Summarize"
+                    Clicked="OpenSummaryScreenClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

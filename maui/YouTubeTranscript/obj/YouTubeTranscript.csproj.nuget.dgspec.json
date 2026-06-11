@@ -1,31 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "/Users/nehamanker/Documents/GitHub/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj": {}
+    "/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj": {}
   },
   "projects": {
-    "/Users/nehamanker/Documents/GitHub/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj": {
+    "/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/nehamanker/Documents/GitHub/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj",
+        "projectUniqueName": "/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj",
         "projectName": "YouTubeTranscript",
-        "projectPath": "/Users/nehamanker/Documents/GitHub/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj",
-        "packagesPath": "/Users/nehamanker/.nuget/packages/",
-        "outputPath": "/Users/nehamanker/Documents/GitHub/Youtube_transcript/maui/YouTubeTranscript/obj/",
+        "projectPath": "/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj",
+        "packagesPath": "/Users/amicustechnology/.nuget/packages/",
+        "outputPath": "/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/obj/",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "configFilePaths": [
-          "/Users/nehamanker/.nuget/NuGet/NuGet.Config"
+          "/Users/amicustechnology/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0-ios"
         ],
         "sources": {
-          "/Users/nehamanker/.dotnet/library-packs": {},
+          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net10.0-ios26.4": {
+          "net10.0-ios26.2": {
             "targetAlias": "net10.0-ios",
             "projectReferences": {}
           }
@@ -40,10 +40,10 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.200"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
-        "net10.0-ios26.4": {
+        "net10.0-ios26.2": {
           "targetAlias": "net10.0-ios",
           "dependencies": {
             "Microsoft.Extensions.Logging.Debug": {
@@ -57,7 +57,7 @@
             "Microsoft.NET.ILLink.Tasks": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.6, )",
+              "version": "[10.0.3, )",
               "autoReferenced": true
             }
           },
@@ -75,7 +75,7 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.NETCore.App.Ref",
-              "version": "[10.0.8, 10.0.8]"
+              "version": "[10.0.5, 10.0.5]"
             }
           ],
           "frameworkReferences": {
@@ -89,7 +89,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/Users/nehamanker/.dotnet/sdk/10.0.202/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

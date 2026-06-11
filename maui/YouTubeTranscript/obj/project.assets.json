@@ -1,7 +1,7 @@
 {
   "version": 3,
   "targets": {
-    "net10.0-ios26.4": {
+    "net10.0-ios26.2": {
       "Microsoft.Extensions.Configuration/10.0.0": {
         "type": "package",
         "dependencies": {
@@ -459,14 +459,14 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.6": {
+      "Microsoft.NET.ILLink.Tasks/10.0.3": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       }
     },
-    "net10.0-ios26.4/iossimulator-arm64": {
+    "net10.0-ios26.2/iossimulator-arm64": {
       "Microsoft.Extensions.Configuration/10.0.0": {
         "type": "package",
         "dependencies": {
@@ -924,7 +924,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.6": {
+      "Microsoft.NET.ILLink.Tasks/10.0.3": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -2026,10 +2026,10 @@
         "microsoft.maui.resizetizer.nuspec"
       ]
     },
-    "Microsoft.NET.ILLink.Tasks/10.0.6": {
-      "sha512": "QKuvS0LWX4fjFqeDkyM7Kqt8P3wYTiPD4nwU+9y59n0sCiG714fxDgbbN82vDnzq89AF/PiHl92TP2C4aFDUQA==",
+    "Microsoft.NET.ILLink.Tasks/10.0.3": {
+      "sha512": "0B6nZyCHWXnvmlB559oduOspVdNOnpNXPjhpWVMovLPAsDVG7A4jJR9rzECf67JUzxP8/ee/wA8clwIzJcWNFA==",
       "type": "package",
-      "path": "microsoft.net.illink.tasks/10.0.6",
+      "path": "microsoft.net.illink.tasks/10.0.3",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -2042,7 +2042,7 @@
         "build/Microsoft.NET.ILLink.Analyzers.props",
         "build/Microsoft.NET.ILLink.Tasks.props",
         "build/Microsoft.NET.ILLink.targets",
-        "microsoft.net.illink.tasks.10.0.6.nupkg.sha512",
+        "microsoft.net.illink.tasks.10.0.3.nupkg.sha512",
         "microsoft.net.illink.tasks.nuspec",
         "tools/net/ILLink.Tasks.deps.json",
         "tools/net/ILLink.Tasks.dll",
@@ -2078,37 +2078,37 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net10.0-ios26.4": [
+    "net10.0-ios26.2": [
       "Microsoft.Extensions.Logging.Debug >= 10.0.0",
       "Microsoft.Maui.Controls >= 10.0.20",
-      "Microsoft.NET.ILLink.Tasks >= 10.0.6"
+      "Microsoft.NET.ILLink.Tasks >= 10.0.3"
     ]
   },
   "packageFolders": {
-    "/Users/nehamanker/.nuget/packages/": {}
+    "/Users/amicustechnology/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/nehamanker/Documents/GitHub/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj",
+      "projectUniqueName": "/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj",
       "projectName": "YouTubeTranscript",
-      "projectPath": "/Users/nehamanker/Documents/GitHub/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj",
-      "packagesPath": "/Users/nehamanker/.nuget/packages/",
-      "outputPath": "/Users/nehamanker/Documents/GitHub/Youtube_transcript/maui/YouTubeTranscript/obj/",
+      "projectPath": "/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/YouTubeTranscript.csproj",
+      "packagesPath": "/Users/amicustechnology/.nuget/packages/",
+      "outputPath": "/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/obj/",
       "projectStyle": "PackageReference",
       "crossTargeting": true,
       "configFilePaths": [
-        "/Users/nehamanker/.nuget/NuGet/NuGet.Config"
+        "/Users/amicustechnology/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0-ios"
       ],
       "sources": {
-        "/Users/nehamanker/.dotnet/library-packs": {},
+        "/usr/local/share/dotnet/library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net10.0-ios26.4": {
+        "net10.0-ios26.2": {
           "targetAlias": "net10.0-ios",
           "projectReferences": {}
         }
@@ -2123,10 +2123,10 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
-      "net10.0-ios26.4": {
+      "net10.0-ios26.2": {
         "targetAlias": "net10.0-ios",
         "dependencies": {
           "Microsoft.Extensions.Logging.Debug": {
@@ -2140,7 +2140,7 @@
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[10.0.6, )",
+            "version": "[10.0.3, )",
             "autoReferenced": true
           }
         },
@@ -2158,7 +2158,7 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.NETCore.App.Ref",
-            "version": "[10.0.8, 10.0.8]"
+            "version": "[10.0.5, 10.0.5]"
           }
         ],
         "frameworkReferences": {
@@ -2172,7 +2172,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/Users/nehamanker/.dotnet/sdk/10.0.202/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
