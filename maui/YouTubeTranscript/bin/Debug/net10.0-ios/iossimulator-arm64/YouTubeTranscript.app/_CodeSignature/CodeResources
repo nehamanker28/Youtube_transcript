@@ -84,6 +84,10 @@
 		<data>
 		kMM/hdnZfPgRglvw4lsJkVeF69s=
 		</data>
+		<key>Microsoft.Maui.Controls.HotReload.Forms.dll</key>
+		<data>
+		f0z1oS+bD7GN6baCNrQBY0h9y94=
+		</data>
 		<key>Microsoft.Maui.Controls.Xaml.dll</key>
 		<data>
 		Okfx/VA5vnf898IcbFWSuAjMSt4=
@@ -111,6 +115,18 @@
 		<key>Microsoft.VisualBasic.dll</key>
 		<data>
 		QT0jt2eWQH1F/CiOaAlJz569Vrc=
+		</data>
+		<key>Microsoft.VisualStudio.DesignTools.MobileTapContracts.dll</key>
+		<data>
+		+hH/px0NjOQxmb6w9odusfSA1vA=
+		</data>
+		<key>Microsoft.VisualStudio.DesignTools.TapContract.dll</key>
+		<data>
+		L53NSyiNZ+8ggXqmGL45qiyLTmo=
+		</data>
+		<key>Microsoft.VisualStudio.DesignTools.XamlTapContract.dll</key>
+		<data>
+		+P6kRBhdbsAOolsLISwfTgfoXLE=
 		</data>
 		<key>Microsoft.Win32.Primitives.dll</key>
 		<data>
@@ -818,11 +834,11 @@
 		</data>
 		<key>YouTubeTranscript.dll</key>
 		<data>
-		bnS+znE05UHmOBFVwZiHcAThnIs=
+		11zo3k9kVe46nQHiQzR5EO1P5BU=
 		</data>
 		<key>YouTubeTranscript.pdb</key>
 		<data>
-		PLt5dTSGIfnvfm7Y+3G3B8U35OU=
+		VZ49DGrms7ZfJsgIeofOPR8pP6A=
 		</data>
 		<key>appicon60x60@2x.png</key>
 		<data>
@@ -1188,6 +1204,13 @@
 			aq+Sk0P9AkFdbLXZA4FsLxyDGxlL/noVeJh5CT0Pprc=
 			</data>
 		</dict>
+		<key>Microsoft.Maui.Controls.HotReload.Forms.dll</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			VKsbg5QQxA+VCczzXYuwA1UTUM/Nw6kvaGhsuDnVHcY=
+			</data>
+		</dict>
 		<key>Microsoft.Maui.Controls.Xaml.dll</key>
 		<dict>
 			<key>hash2</key>
@@ -1235,6 +1258,27 @@
 			<key>hash2</key>
 			<data>
 			AVC8+1LbpNBzN0YE+x4WB88vypp0DIpXZ+XJuHvd3S8=
+			</data>
+		</dict>
+		<key>Microsoft.VisualStudio.DesignTools.MobileTapContracts.dll</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			x9CQHI+I1yChiRLo52YB7cmNFAc+5FDwHUVTHhBePVc=
+			</data>
+		</dict>
+		<key>Microsoft.VisualStudio.DesignTools.TapContract.dll</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			5N60vZD9wHZUphGMvN6A4I3uwpZJcI/wsa0SfEJ9Vo0=
+			</data>
+		</dict>
+		<key>Microsoft.VisualStudio.DesignTools.XamlTapContract.dll</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			JKtwQMVWXSi3ZArSyB6yxyG87Ow96dD36MVDOlm0zy8=
 			</data>
 		</dict>
 		<key>Microsoft.Win32.Primitives.dll</key>
@@ -2466,14 +2510,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OF5Ksex+4EEhwNPcx3G8gSziC3GfZP38Ah8NPl3JmD8=
+			4Wz5h2jOpA5vACuYxq/BYM2cBdt+V4zIkgRlpXIVJ6o=
 			</data>
 		</dict>
 		<key>YouTubeTranscript.pdb</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ifi4pCyid/WCskzu8kwlou9Yf0suQ02hGQIJvPOFNKY=
+			D2kU3XAcEQAhMtf8r7FPlSFqLLnU6OUNvPzTOUxt9V4=
 			</data>
 		</dict>
 		<key>appicon60x60@2x.png</key>

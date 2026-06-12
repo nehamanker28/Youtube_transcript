@@ -50,6 +50,10 @@
 /Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/Microsoft.Maui.dll
 /Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/Microsoft.Maui.Essentials.dll
 /Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/Microsoft.Maui.Graphics.dll
+/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/Microsoft.Maui.Controls.HotReload.Forms.dll
+/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/Microsoft.VisualStudio.DesignTools.MobileTapContracts.dll
+/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/Microsoft.VisualStudio.DesignTools.TapContract.dll
+/Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/Microsoft.VisualStudio.DesignTools.XamlTapContract.dll
 /Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/YouTubeTranscript.dll
 /Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/Microsoft.CSharp.dll
 /Users/amicustechnology/YTTranscribe/Youtube_transcript/maui/YouTubeTranscript/bin/Debug/net10.0-ios/iossimulator-arm64/publish/../YouTubeTranscript.app/Microsoft.VisualBasic.Core.dll

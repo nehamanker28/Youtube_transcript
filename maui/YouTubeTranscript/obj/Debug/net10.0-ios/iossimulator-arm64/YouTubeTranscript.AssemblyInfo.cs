@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("YouTubeTranscript")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+938f94e9bafea467803dc60f11f478199fea2cf0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+3828273b0e03f6df472b8823cedbc06e813282a2")]
 [assembly: System.Reflection.AssemblyProductAttribute("YouTubeTranscript")]
 [assembly: System.Reflection.AssemblyTitleAttribute("YouTubeTranscript")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
